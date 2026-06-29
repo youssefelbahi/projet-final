@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSmart - Solutions Innovantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🚀 TechSmart</div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#produits">Nos Produits</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+                <div class="cart-widget" onclick="toggleCartModal()">
+                    🛒 Panier : <span id="cart-count">0</span>
+                </div>
+            </li
+        </ul>
+    </nav>
+
+    <header id="accueil" class="hero-section">
+        <div class="hero-content">
+            <h1>Bienvenue chez TechSmart ✨</h1>
+            <p>Des technologies innovantes pour résoudre vos problèmes et simplifier votre quotidien.</p>
+            <a href="#produits" class="btn-hero">Découvrir nos produits 🛒</a>
+        </div>
+    </header>
+
+    <section id="produits" class="main-container">
+        <h2 class="section-title">💡 Nos Produits Révolutionnaires</h2>
+        
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <a href="https://fr.wikipedia.org/wiki/Lampe_LED" target="_blank" title="Cliquez pour plus d'infos scientifiques">
+                    <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?q=80&w=400" alt="Lampe Smart" class="product-img">
+                </a>
+                <h3>1. Lampe LED Intelligente 💡</h3>
+                <p class="problem"><b>Problème :</b> Fatigue visuelle et forte consommation d'énergie.</p>
+                <p class="price">39.99 €</p>
+                <div class="button-group">
+                    <button class="btn btn-info" onclick="toggleDetails('details1', this)">Détails</button>
+                    <button class="btn btn-buy" onclick="acheter('Lampe LED', 39.99)">Acheter</button>
+                </div>
+                <div id="details1" class="hidden-box">
+                    <ul>
+                        <li>Lumière anti-lumière bleue</li>
+                        <li>Économie d'énergie de 80%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="https://fr.wikipedia.org/wiki/Montre_connect%C3%A9e" target="_blank" title="Cliquez pour plus d'infos scientifiques">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=400" alt="Montre Smart" class="product-img">
+                </a>
+                <h3>2. Montre Connectée Health ⌚</h3>
+                <p class="problem"><b>Problème :</b> Manque de suivi de santé et sédentarité au quotidien.</p>
+                <p class="price">59.99 €</p>
+                <div class="button-group">
+                    <button class="btn btn-info" onclick="toggleDetails('details2', this)">Détails</button>
+                    <button class="btn btn-buy" onclick="acheter('Montre Connectée', 59.99)">Acheter</button>
+                </div>
+                <div id="details2" class="hidden-box">
+                    <ul>
+                        <li>Analyse du sommeil et stress</li>
+                        <li>Rappels d'activité physique</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="https://fr.wikipedia.org/wiki/Casque_anti-bruit" target="_blank" title="Cliquez pour plus d'infos scientifiques">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=400" alt="Casque Smart" class="product-img">
+                </a>
+                <h3>3. Casque Anti-Bruit Pro 🎧</h3>
+                <p class="problem"><b>Problème :</b> Distraction et manque de concentration pendant les révisions.</p>
+                <p class="price">89.99 €</p>
+                <div class="button-group">
+                    <button class="btn btn-info" onclick="toggleDetails('details3', this)">Détails</button>
+                    <button class="btn btn-buy" onclick="acheter('Casque Anti-Bruit', 89.99)">Acheter</button>
+                </div>
+                <div id="details3" class="hidden-box">
+                    <ul>
+                        <li>Isolation sonore active à 95%</li>
+                        <li>Autonomie de 40 heures</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <span class="close-modal" onclick="toggleCartModal()">&times;</span>
+            <h2>🛒 Votre Panier</h2>
+            <div id="cart-items-container">
+                <p class="empty-cart-msg">Votre panier est vide.</p>
+            </div>
+            <div class="cart-total-section">
+                <h3>Total : <span id="cart-total-price">0.00</span> €</h3>
+            </div>
+            <div class="cart-modal-actions">
+                <button class="btn btn-clear" onclick="viderPanier()">Vider</button>
+                <button class="btn btn-checkout" onclick="commander()">Commander</button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <h3>📞 Contactez Notre Équipe</h3>
+            <p>📍 <b>Adresse :</b> Tunis, Tunisie</p>
+            <p>📧 <b>Email :</b> support@techsmart.com</p>
+            <p>☎️ <b>Téléphone :</b> +216 22 222 222</p>
+            <div class="footer-line"></div>
+            <p class="copyright">&copy; 2026 TechSmart - Projet de Fin d'Anné </p>
+        </div>
+    </footer>
+
+    <script src="projet.js"></script>
+</body>
+</html>
